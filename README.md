@@ -5,3 +5,5 @@ Refer individual folders of this repository for detailed instructions
 ```
 https://kubernetes.io/docs/tasks/run-application/run-replicated-stateful-application/
 ```
+Updated author info
+Author updated: Ayfilla Payizova
